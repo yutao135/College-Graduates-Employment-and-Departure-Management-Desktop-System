@@ -1,0 +1,34 @@
+# Visual Studio workspace and per-user settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+x64/
+x86/
+artifacts/
+TestResults/
+*.pdb
+*.cache
+
+# NuGet packages are restored from packages.config
+/packages/
+
+# Uncompiled legacy duplicate BLL sources; the project compiles /BLL/*.cs only
+/BLL/bll/
+
+# Local IDE/editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Logs and local database backups
+*.log
+*.bak
