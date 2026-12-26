@@ -97,7 +97,7 @@ SQL脚本/                                全新安装和现有数据库升级�
 
 `Initial Catalog` 应与数据库名一致。Windows 身份验证使用**启动程序的 Windows 账号**访问数据库，该账号必须按上一节授权；在另一台电脑上运行时，默认会尝试连接那台电脑配置的实例，不会自动连接本仓库作者的数据库。
 
-如需 SQL Server 身份验证，目标实例必须启用 SQL Server 身份验证（混合模式），并将连接字符串改为 SQL 登录配置，例如 `User ID=应用登录名;Password=本机设置的密码;`。同时需要为该 SQL 登录名创建 `GraduateManagementDB` 数据库用户并加入 `GraduateAppRole`。不要把个人 `sa` 密码或其他真实凭据提交到 GitHub。`sa` 是 SQL Server 登录名，不是实例名；桌面应用只需连接到有正确数据库权限的实例和账号。
+如需 SQL Server 身份验证，目标实例必须启用 SQL Server 身份验证（混合模式），并将连接字符串改为 SQL 登录配置，例如 `User ID=应用登录名;Password=本机设置的密码;`。同时需要为该 SQL 登录名创建 `GraduateManagementDB` 数据库用户并加入 `GraduateAppRole`。
 
 ## 编译与运行
 
